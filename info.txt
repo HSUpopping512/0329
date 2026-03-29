@@ -1,0 +1,56 @@
+Sheets: ['W11', 'sheet1', 'change', 'by Series', 'by Family', '98.46%up']
+
+--- Sheet: W11 ---
+Columns: ['Org.', 'MES', 'Customer', 'CustomerLotNo', 'Product Family', 'IncomeCustomer', 'IncomingNo', 'OPNo', 'SLS', 'SLS良率', 'Product Type', 'Cust OPNo', 'Temp', 'LBoard', 'HandlerType', 'HandlerNo', 'LotNo', 'DateCode', 'DeviceNo', 'PackageType', 'BIHour', 'ProgramName', 'ProgramVer', '測試秒數', 'Tester', 'RCVConfirmDate', 'CheckInTime', 'CheckOutTime', 'DieQty', 'TestQty', 'SampleQty', 'RCVQty', 'CheckInQty', 'PassQty', 'FailQty', 'BIN1Qty', 'BIN2Qty', 'BIN3Qty', 'BIN4Qty', 'BIN5Qty', 'BIN6Qty', 'BIN7Qty', 'BIN8Qty', 'BodyQty', 'MarkQty', 'FootQty', 'FaceQty', 'ScrapQty', 'LossQty', 'OtherQty', 'StandYield', 'FinalYield', 'Yield Diff', 'FirstYield', 'First BIN1 Qty', 'First BIN2 Qty', 'First BIN3 Qty', 'First BIN4 Qty', 'First BIN5 Qty', 'First BIN6 Qty', 'First BIN7 Qty', 'First BIN8 Qty', 'FirstMarkQty', 'First Foot Qty', 'First Pass Qty', 'HoldNo', 'LotSerial', 'ProductNo', 'EAMS Load Board', 'LotType', 'OPType', 'FlowType', 'BIStartTime', 'BIEndTime', 'ReBURNIN', 'ReBURNIN1', 'CPBin', 'TraceCode', 'DiffusionLot', 'OriginalLotNo', 'LINE', '區域', 'socket', 'RT次數']
+Data Head:
+  Org.  ... RT次數
+0  KYE  ...    1
+1  KYE  ...    1
+
+[2 rows x 84 columns]
+
+--- Sheet: sheet1 ---
+Columns: ['Org.', 'MES', 'Customer', 'CustomerLotNo', 'Product Family', 'IncomeCustomer', 'IncomingNo', 'OPNo', 'SLS', 'SLS良率', 'Product Type', 'Cust OPNo', 'Temp', 'LBoard', 'HandlerType', 'HandlerNo', 'LotNo', 'DateCode', 'DeviceNo', 'PackageType', 'BIHour', 'ProgramName', 'ProgramVer', '測試秒數', 'Tester', 'RCVConfirmDate', 'CheckInTime', 'CheckOutTime', 'DieQty', 'TestQty', 'SampleQty', 'RCVQty', 'CheckInQty', 'PassQty', 'FailQty', 'BIN1Qty', 'BIN2Qty', 'BIN3Qty', 'BIN4Qty', 'BIN5Qty', 'BIN6Qty', 'BIN7Qty', 'BIN8Qty', 'BodyQty', 'MarkQty', 'FootQty', 'FaceQty', 'ScrapQty', 'LossQty', 'OtherQty', 'StandYield', 'FinalYield', 'Yield Diff', 'FirstYield', 'First BIN1 Qty', 'First BIN2 Qty', 'First BIN3 Qty', 'First BIN4 Qty', 'First BIN5 Qty', 'First BIN6 Qty', 'First BIN7 Qty', 'First BIN8 Qty', 'FirstMarkQty', 'First Foot Qty', 'First Pass Qty', 'HoldNo', 'LotSerial', 'ProductNo', 'EAMS Load Board', 'LotType', 'OPType', 'FlowType', 'BIStartTime', 'BIEndTime', 'ReBURNIN', 'ReBURNIN1', 'CPBin', 'TraceCode', 'DiffusionLot', 'OriginalLotNo', 'LINE', '區域', 'socket', 'RT次數']
+Data Head:
+  Org.  ... RT次數
+0  KYE  ...    1
+1  KYE  ...    1
+
+[2 rows x 84 columns]
+
+--- Sheet: change ---
+Columns: ['Series', 'Product Family', 'PassQty', 'First Pass Qty', 'TestQty', 'LotType', 'CheckOutTime']
+Data Head:
+  Series  ...        CheckOutTime
+0     PS  ... 2026-03-11 08:35:47
+1     PS  ... 2026-03-11 21:32:06
+
+[2 rows x 7 columns]
+
+--- Sheet: by Series ---
+Columns: ['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11']
+Data Head:
+  Unnamed: 0  ... Unnamed: 11
+0        NaN  ...         NaN
+1        列標籤  ...         NaN
+
+[2 rows x 12 columns]
+
+--- Sheet: by Family ---
+Columns: ['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3']
+Data Head:
+  Unnamed: 0  ...    Unnamed: 3
+0        NaN  ...           NaN
+1        列標籤  ...  加總 - TestQty
+
+[2 rows x 4 columns]
+
+--- Sheet: 98.46%up ---
+Columns: ['量產批', 'First Pass Qty', 'PassQty', 'TestQty', 'Unnamed: 4', 'Final yield']
+Data Head:
+      量產批  ...  Final yield
+0  PS5512  ...     0.888610
+1  TT7000  ...     0.942438
+
+[2 rows x 6 columns]
+

@@ -1,0 +1,35 @@
+by Series:
+     0                    1             2             3            4            5    6   7    8            9            10   11
+0   NaN                  NaN           NaN           NaN          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+1   NaN                  NaN           NaN           NaN          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+2   列標籤  加總 - First Pass Qty  加總 - PassQty  加總 - TestQty  First yield  Final Yield  GAP NaN  NaN          NaN          NaN  NaN
+3   工程批              4208271       4472925       4580380          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+4    DP              2393617       2472767       2509579          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+5    PS              1725738       1897465       1963598          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+6    TT                88916        102693        107203          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+7   量產批              2380191       2508839       2570752          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+8    DP              1572184       1643196       1672628          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+9    PS               731199        784473        812222          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+10   TT                76808         81170         85902          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+11   總計              6588462       6981764       7151132          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+12  NaN                  NaN           NaN           NaN          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+13  NaN                  NaN           NaN           NaN          NaN          NaN  NaN NaN  NaN          NaN          NaN  NaN
+14  NaN                  NaN           NaN           NaN          NaN          NaN  NaN NaN  NaN  First Yield  Final Yield  Gap
+
+by Family:
+        0                    1             2             3
+0     NaN                  NaN           NaN           NaN
+1     NaN                  NaN           NaN           NaN
+2     列標籤  加總 - First Pass Qty  加總 - PassQty  加總 - TestQty
+3     工程批              4208271       4472925       4580380
+4   DP803                15393         16718         17640
+5   DP815              1162706       1193577       1205785
+6   DP818                 5438         11200         11200
+7   DP825               229983        235449        236854
+8   DP828                14414         14580         14790
+9   DP855               595376        611364        624713
+10  DP865                 6401          7027          7119
+11  PS176                47487         52145         53900
+12  PS186                85062         95184         97312
+13  PS190               219299        223792        226954
+14  PS196                14465         14774         15647
